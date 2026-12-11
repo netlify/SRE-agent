@@ -1,6 +1,6 @@
 module "nf_service" {
   source       = "spacelift.io/netlify/aws-nf-service/default"
-  version      = "0.6.0"
+  version      = "0.8.0"
   service_name = local.service_name
   account_name = local.account_name
   region_name  = var.region_name
